@@ -1,5 +1,6 @@
 {
   "name": "pdf-editor",
+  "homepage": "https://github.com/badal773/pdf-editor",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,10 +8,13 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
     "fabric": "^6.9.0",
+    "gh-pages": "^6.3.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^5.4.449",
     "react": "^19.2.0",
